@@ -1,1 +1,3 @@
-Welcome to the usedit wiki!
+Welcome to the USEDit Wiki.
+
+This wiki is under development.
