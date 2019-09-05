@@ -137,7 +137,8 @@ Entity Browser IEF
 
 * Font Awesome Media Entity
 
-* Libraries
+* Libraries 
+** not sure which to install: Libraries API, Libraries UI 
 
 * Masquerade
 
@@ -197,7 +198,7 @@ Paragraphs Demo
 
 ## SEMANTIC
 
-* Semantic Mapping Tool
+* [Can't find so uninstall on hosted site] Semantic Mapping Tool
 
 
 ## SEMANTIC DRUPAL
