@@ -56,11 +56,11 @@ Create New Revision
 
 * Manufacturer | field_manufacturer | Entity reference	
 
-* Photographs | field_image | Image	
+* Photographs | field_image [changed to field_equipment_image] | Image	
 
-* RRID | field_rrid | Text (formatted)	
+* RRID | field_rrid | Text (formatted) [changed to Text (plain)]	
 
-* Specifications | field_specifications | Text (formatted, long)	
+* Specifications | field_specifications | Text (formatted, long)[Changed to Text (formatted, png, with summary)	
 
 * USEDit ID | field_usedit_id | Text (plain)	
 
@@ -134,11 +134,11 @@ Instance Name
 
 #### Preview before submitting: 
 
-Required
+Required [Changed to Optional]
 
 #### Explanation or submission guidelines: 
 
-Enter the name of the piece of  equipment in this format: [Equipment Name], [Institution Name], [Facility Name (if applicable)]. If there are more than one pieces of equipment add an indication of numeration in parentheses.
+Enter the name of the piece of  equipment in this format: [Equipment Name], [Institution Name], [Facility Name (if applicable)]. If there are more than one pieces of equipment at your facility add an indication of numeration in parentheses.
 
 ### PUBLISHING OPTIONS
 
@@ -153,6 +153,8 @@ Create New Revision
 ### MENU SETTINGS
 
 [None selected]
+
+[Changed to Available menus = Tools; Default parent item = -- Add content]
 
 ### SCHEDULER 
 
@@ -172,7 +174,7 @@ Create New Revision
 
 * Equipment Profile | field_equipment_profile | Entity reference	
 
-* Facility | field_instance_facility | Text (plain)	
+* Facility | field_instance_facility | Text (plain)	[Changed to Entity reference to Facility Taxonomy]
 
 * Facility Website | field_facility_website | Link
 
@@ -212,6 +214,8 @@ Optional
 
 [None selected]
 
+[Changed to Available menus = Tools; Default parent item = -- Add content]
+
 ### SCHEDULER 
 
 [None selected]
@@ -222,7 +226,9 @@ Optional
 
 * Description | body | Text (formatted, long, with summary)	
 
-* System Image | field_field_system_image | Image	
+[Changed to System Description]
+
+* System Image | field_field_system_image [Is extra "field' a typo?] | Image	
 
 * System Website | field_link_field_system_website | Link
 
