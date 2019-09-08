@@ -6,7 +6,7 @@
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | **Actions** | | | | | |
 | Administer actions | | | | |X|
-| Backup and Migrate | | | | | |
+| **Backup and Migrate** | | | | | |
 | Access backup files | | | | |X|
 | Administer Backup and Migrate | | | | |X|
 | Perform a backup | | | | |X|
@@ -147,7 +147,7 @@
 | View all media revisions | | | |X|X|
 | View media |X|X|X|X|X|
 | View own unpublished media  | |X|X|X|X|
-| Migrate Tools | | | | | |
+| **Migrate Tools** | | | | | |
 | Administer migrations | | | | |X|
 | **Node** | | | | | |
 | Article: Create new content | | | |X|X|
@@ -360,7 +360,7 @@
 | Edit webform source code | | | |X|X|
 | View any webform submission | | | |X|X|
 | View own webform submission | | | |X|X|
-| Webform Node | | | | | |
+| **Webform Node** | | | | | |
 | Delete webform submissions for any node | | | |X|X|
 | Delete webform submissions for own node | | | |X|X|
 | Edit webform submissions for any node | | | |X|X|
