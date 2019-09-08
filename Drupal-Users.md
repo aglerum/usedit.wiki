@@ -194,76 +194,74 @@ All permissions selected.
 | View media |X|X|X|X|X|
 | View own unpublished media  | |X|X|X|X|
 | Migrate Tools | | | | | |
-
-STOPPED HERE
 | Administer migrations | | | | |X|
-| Node | | | | |X|
-| Article: Create new content | | | | |X|
-| Basic page: Create new content | | | | |X|
-| Equipment Profile: Create new content | | | | |X|
-| Equipment Taxonomy: Create new content | | | | |X|
-| Instance Profile: Create new content | | | | |X|
-| System Profile: Create new content | | | | |X|
-| Webform: Create new content | | | | |X|
-| Article: Delete any content | | | | |X|
-| Basic page: Delete any content | | | | |X|
-| Equipment Profile: Delete any content | | | | |X|
-| Equipment Taxonomy: Delete any content | | | | |X|
-| Instance Profile: Delete any content | | | | |X|
-| System Profile: Delete any content | | | | |X|
-| Webform: Delete any content | | | | |X|
-| Article: Delete own content | | | | |X|
-| Basic page: Delete own content | | | | |X|
-| Equipment Profile: Delete own content | | | | |X|
-| Equipment Taxonomy: Delete own content | | | | |X|
-| Instance Profile: Delete own content | | | | |X|
-| System Profile: Delete own content | | | | |X|
-| Webform: Delete own content | | | | |X|
-| Article: Delete revisions | | | | |X|
-| Basic page: Delete revisions | | | | |X|
-| Equipment Profile: Delete revisions | | | | |X|
-| Equipment Taxonomy: Delete revisions | | | | |X|
-| Instance Profile: Delete revisions | | | | |X|
-| System Profile: Delete revisions | | | | |X|
-| Webform: Delete revisions | | | | |X|
-| Article: Edit any content | | | | |X|
-| Basic page: Edit any content | | | | |X|
-| Equipment Profile: Edit any content | | | | |X|
-| Equipment Taxonomy: Edit any content | | | | |X|
-| Instance Profile: Edit any content | | | | |X|
-| System Profile: Edit any content | | | | |X|
-| Webform: Edit any content | | | | |X|
-| Article: Edit own content | | | | |X|
-| Basic page: Edit own content | | | | |X|
-| Equipment Profile: Edit own content | | | | |X|
-| Equipment Taxonomy: Edit own content | | | | |X|
-| Instance Profile: Edit own content | | | | |X|
-| System Profile: Edit own content | | | | |X|
-| Webform: Edit own content | | | | |X|
-| Article: Revert revisions | | | | |X|
-| Basic page: Revert revisions | | | | |X|
-| Equipment Profile: Revert revisions | | | | |X|
-| Equipment Taxonomy: Revert revisions | | | | |X|
-| Instance Profile: Revert revisions | | | | |X|
-| System Profile: Revert revisions | | | | |X|
-| Webform: Revert revisions | | | | |X|
-| Article: View revisions | | | | |X|
-| Basic page: View revisions | | | | |X|
-| Equipment Profile: View revisions | | | | |X|
-| Equipment Taxonomy: View revisions | | | | |X|
-| Instance Profile: View revisions | | | | |X|
-| System Profile: View revisions | | | | |X|
-| Webform: View revisions | | | | |X|
-| Access the Content overview page | | | | |X|
-| Administer content | | | | |X|
-| Administer content types | | | | |X|
-| Bypass content access control | | | | |X|
-| Delete all revisions | | | | |X|
-| Revert all revisions | | | | |X|
-| View all revisions | | | | |X|
-| View published content | | | | |X|
-| View own unpublished content | | | | |X|
-| Paragraphs | | | | |X|
+| Node | | | | | |
+| Article: Create new content | | | |X|X|
+| Basic page: Create new content | | | |X|X|
+| Equipment Profile: Create new content | | |X|X|X|
+| Equipment Taxonomy: Create new content | | |X|X|X|
+| Instance Profile: Create new content | | |X|X|X|
+| System Profile: Create new content | | |X|X|X|
+| Webform: Create new content | | | |X|X|
+| Article: Delete any content | | | |X|X|
+| Basic page: Delete any content | | | |X|X|
+| Equipment Profile: Delete any content | | | |X|X|
+| Equipment Taxonomy: Delete any content | | | |X|X|
+| Instance Profile: Delete any content | | | |X|X|
+| System Profile: Delete any content | | | |X|X|
+| Webform: Delete any content | | | |X|X|
+| Article: Delete own content | | | |X|X|
+| Basic page: Delete own content | | | |X|X|
+| Equipment Profile: Delete own content | | |X|X|X|
+| Equipment Taxonomy: Delete own content | | |X|X|X|
+| Instance Profile: Delete own content | | |X|X|X|
+| System Profile: Delete own content | | |X|X|X|
+| Webform: Delete own content | | | |X|X|
+| Article: Delete revisions | | | |X|X|
+| Basic page: Delete revisions | | | |X|X|
+| Equipment Profile: Delete revisions | | |X|X|X|
+| Equipment Taxonomy: Delete revisions | | |X|X|X|
+| Instance Profile: Delete revisions | | |X|X|X|
+| System Profile: Delete revisions | | |X|X|X|
+| Webform: Delete revisions | | | |X|X|
+| Article: Edit any content | | | |X|X|
+| Basic page: Edit any content | | | |X|X|
+| Equipment Profile: Edit any content | | | |X|X|
+| Equipment Taxonomy: Edit any content | | | |X|X|
+| Instance Profile: Edit any content | | | |X|X|
+| System Profile: Edit any content | | | |X|X|
+| Webform: Edit any content | | | |X|X|
+| Article: Edit own content | | | |X|X|
+| Basic page: Edit own content | | | |X|X|
+| Equipment Profile: Edit own content | | |X|X|X|
+| Equipment Taxonomy: Edit own content | | |X|X|X|
+| Instance Profile: Edit own content | | |X|X|X|
+| System Profile: Edit own content | | |X|X|X|
+| Webform: Edit own content | | | |X|X|
+| Article: Revert revisions | | | |X|X|
+| Basic page: Revert revisions | | | |X|X|
+| Equipment Profile: Revert revisions | | |X|X|X|
+| Equipment Taxonomy: Revert revisions | | |X|X|X|
+| Instance Profile: Revert revisions | | |X|X|X|
+| System Profile: Revert revisions | | |X|X|X|
+| Webform: Revert revisions | | | |X|X|
+| Article: View revisions | | | |X|X|
+| Basic page: View revisions | | | |X|X|
+| Equipment Profile: View revisions | | |X|X|X|
+| Equipment Taxonomy: View revisions | | |X|X|X|
+| Instance Profile: View revisions | | |X|X|X|
+| System Profile: View revisions | | |X|X|X|
+| Webform: View revisions | | | |X|X|
+| Access the Content overview page | | | |X|X|
+| Administer content | | | |X|X|
+| Administer content types | | | |X|X|
+| Bypass content access control | | | |X|X|
+| Delete all revisions | | | |X|X|
+| Revert all revisions | | | |X|X|
+| View all revisions | | | |X|X|
+| View published content |X|X|X|X|X|
+| View own unpublished content | | |X|X|X|
+| Paragraphs | | | | | |
 | Administer Paragraphs settings | | | | |X|
 | Administer Paragraphs types | | | | |X|
 | Edit behavior plugin settings | | | | |X|
@@ -278,15 +276,15 @@ STOPPED HERE
 | From library: Edit content | | | | |X|
 | From library: View content | | | | |X|
 | Bypass Paragraphs type content access control | | | | |X|
-| Path | | | | |X|
+| Path | | | | | |
 | Administer URL aliases | | | | |X|
 | Create and edit URL aliases | | | | |X|
-| Pathauto | | | | |X|
+| Pathauto | | | | | |
 | Administer pathauto | | | | |X|
 | Notify of Path Changes | | | | |X|
 | PoolParty Semantic Connector | | | | |X|
 | Administer the PoolParty Semantic Connector | | | | |X|
-| Profile | | | | |X|
+| Profile | | | | | |
 | Access the profile entities overview page | | | | |X|
 | Administer profile entities | | | | |X|
 | Administer profile types | | | | |X|
@@ -297,125 +295,125 @@ STOPPED HERE
 | User Profile: Update own profile entities | | | | |X|
 | User Profile: View any profile entities | | | | |X|
 | User Profile: View own profile entities | | | | |X|
-| View any profile entities | | | | |X|
-| View own profile entities | | | | |X|
-| View own unpublished profile entities | | | | |X|
-| Quick Edit | | | | |X|
+| View any profile entities | | | |X|X|
+| View own profile entities | |X|X|X|X|
+| View own unpublished profile entities | | |X|X|X|
+| Quick Edit | | | | | |
 | Access in-place editing | | | | |X|
-| RESTful Web Services | | | | |X|
+| RESTful Web Services | | | | | |
 | Administer REST resource configuration | | | | |X|
-| Real name | | | | |X|
+| Real name | | | | | |
 | Administer Real Name | | | | |X|
-| Responsive Image | | | | |X|
+| Responsive Image | | | | | |
 | Administer responsive images | | | | |X|
-| Rules | | | | |X|
+| Rules | | | | | |
 | Administer Rules | | | | |X|
 | Administer Rules components | | | | |X|
 | Administer Rules reactions | | | | |X|
 | Bypass Rules access control | | | | |X|
 | View Rules debug log | | | | |X|
-| Scheduler | | | | |X|
-| Administer scheduler | | | | |X|
-| Schedule content publication | | | | |X|
-| View scheduled content list | | | | |X|
-| Search | | | | |X|
+| Scheduler | | | | | |
+| Administer scheduler | | | |X|X|
+| Schedule content publication | | |X|X|X|
+| View scheduled content list | | |X|X|X|
+| Search | | | | | |
 | Administer search | | | | |X|
-| Use advanced search | | | | |X|
-| Use search | | | | |X|
-| Search API | | | | |X|
+| Use advanced search |X|X|X|X|X|
+| Use search |X|X|X|X|X|
+| Search API | | | | | |
 | Administer Search API | | | | |X|
-| Shortcut | | | | |X|
+| Shortcut | | | | | |
 | Administer shortcuts | | | | |X|
 | Edit current shortcut set | | | | |X|
 | Select any shortcut set | | | | |X|
-| Use shortcuts | | | | |X|
-| Statistics | | | | |X|
+| Use shortcuts | |X|X|X|X|
+| Statistics | | | | | |
 | Administer statistics | | | | |X|
 | View content hits | | | | |X|
-| Structured data JSON-LD | | | | |X|
+| Structured data JSON-LD | | | | | |
 | Manage structured data json | | | | |X|
-| Synonyms | | | | |X|
-| Access synonyms entity autocomplete | | | | |X|
+| Synonyms | | | | | |
+| Access synonyms entity autocomplete | | |X|X|X|
 | Administer synonyms | | | | |X|
-| System | | | | |X|
+| System | | | | | |
 | Administer menus and menu items | | | | |X|
 | Administer modules | | | | |X|
 | Administer site configuration | | | | |X|
 | Administer software updates | | | | |X|
 | Administer themes | | | | |X|
 | Link to any page | | | | |X|
-| Use the administration pages and help | | | | |X|
-| Use the site in maintenance mode | | | | |X|
-| View site reports | | | | |X|
+| Use the administration pages and help | | |X|X|X|
+| Use the site in maintenance mode | | | |X|X|
+| View site reports | | | |X|X|
 | View the administration theme | | | | |X|
-| Taxonomy | | | | |X|
-| Entity: Create terms | | | | |X|
-| Equipment Class: Create terms | | | | |X|
-| Equipment Manufacturers: Create terms | | | | |X|
-| Facilities: Create terms | | | | |X|
-| Institutions: Create terms | | | | |X|
-| Instrument Types: Create terms | | | | |X|
-| Tags: Create terms | | | | |X|
-| Entity: Delete terms | | | | |X|
-| Equipment Class: Delete terms | | | | |X|
-| Equipment Manufacturers: Delete terms | | | | |X|
-| Facilities: Delete terms | | | | |X|
-| Institutions: Delete terms | | | | |X|
-| Instrument Types: Delete terms | | | | |X|
-| Tags: Delete terms | | | | |X|
-| Entity: Edit terms | | | | |X|
-| Equipment Class: Edit terms | | | | |X|
-| Equipment Manufacturers: Edit terms | | | | |X|
-| Facilities: Edit terms | | | | |X|
-| Institutions: Edit terms | | | | |X|
-| Instrument Types: Edit terms | | | | |X|
-| Tags: Edit terms | | | | |X|
-| Access the taxonomy vocabulary overview page | | | | |X|
-| Administer vocabularies and terms | | | | |X|
-| Toolbar | | | | |X|
-| Use the toolbar | | | | |X|
-| Tour | | | | |X|
+| Taxonomy | | | | | |
+| Entity: Create terms | | |X|X|X|
+| Equipment Class: Create terms | | |X|X|X|
+| Equipment Manufacturers: Create terms | | |X|X|X|
+| Facilities: Create terms | | |X|X|X|
+| Institutions: Create terms | | |X|X|X|
+| Instrument Types: Create terms | | |X|X|X|
+| Tags: Create terms |X|X|X|X|X|
+| Entity: Delete terms | | | |X|X|
+| Equipment Class: Delete terms | | | |X|X|
+| Equipment Manufacturers: Delete terms | | | |X|X|
+| Facilities: Delete terms | | | |X|X|
+| Institutions: Delete terms | | | |X|X|
+| Instrument Types: Delete terms | | | |X|X|
+| Tags: Delete terms | | | |X|X|
+| Entity: Edit terms | | |X|X|X|
+| Equipment Class: Edit terms | | |X|X|X|
+| Equipment Manufacturers: Edit terms | | |X|X|X|
+| Facilities: Edit terms | | |X|X|X|
+| Institutions: Edit terms | | |X|X|X|
+| Instrument Types: Edit terms | | |X|X|X|
+| Tags: Edit terms | | |X|X|X|
+| Access the taxonomy vocabulary overview page | | |X|X|X|
+| Administer vocabularies and terms | | | |X|X|
+| Toolbar | | | | | |
+| Use the toolbar | | |X|X|X|
+| Tour | | | | | |
 | Access tours | | | | |X|
-| User | | | | |X|
+| User | | | | | |
 | Administer account settings | | | | |X|
 | Administer permissions | | | | |X|
 | Administer users | | | | |X|
-| Cancel own user account | | | | |X|
+| Cancel own user account | |X|X|X|X|
 | Change own username | | | | |X|
 | Select method for cancelling account | | | | |X|
-| View user information | | | | |X|
-| Views UI | | | | |X|
+| View user information | |X|X|X|X|
+| Views UI | | | | | |
 | Administer views | | | | |X|
-| Webform | | | | |X|
-| Access any webform configuration | | | | |X|
-| Access own webform configuration | | | | |X|
-| Access the webform overview page | | | | |X|
-| Access the webform user submission page | | | | |X|
-| Administer webform element access | | | | |X|
-| Administer webform submissions | | | | |X|
-| Administer webforms | | | | |X|
-| Create webforms | | | | |X|
-| Delete any webform | | | | |X|
-| Delete any webform submission | | | | |X|
-| Delete own webform | | | | |X|
-| Delete own webform submission | | | | |X|
-| Edit CSS/JS webform assets | | | | |X|
-| Edit any webform | | | | |X|
-| Edit any webform submission | | | | |X|
-| Edit own webform | | | | |X|
-| Edit own webform submission | | | | |X|
-| Edit webform Twig templates | | | | |X|
-| Edit webform source code | | | | |X|
-| View any webform submission | | | | |X|
-| View own webform submission | | | | |X|
-| Webform Node | | | | |X|
-| Delete webform submissions for any node | | | | |X|
-| Delete webform submissions for own node | | | | |X|
-| Edit webform submissions for any node | | | | |X|
-| Edit webform submissions for own node | | | | |X|
-| View webform submissions for any node | | | | |X|
-| View webform submissions for own node | | | | |X|
-| Webform Submission Log | | | | |X|
+| Webform | | | | | |
+| Access any webform configuration | | | |X|X|
+| Access own webform configuration | | | |X|X|
+| Access the webform overview page | | | |X|X|
+| Access the webform user submission page | | | |X|X|
+| Administer webform element access | | | |X|X|
+| Administer webform submissions | | | |X|X|
+| Administer webforms | | | |X|X|
+| Create webforms | | | |X|X|
+| Delete any webform | | | |X|X|
+| Delete any webform submission | | | |X|X|
+| Delete own webform | | | |X|X|
+| Delete own webform submission | | | |X|X|
+| Edit CSS/JS webform assets | | | |X|X|
+| Edit any webform | | | |X|X|
+| Edit any webform submission | | | |X|X|
+| Edit own webform | | | |X|X|
+| Edit own webform submission | | | |X|X|
+| Edit webform Twig templates | | | |X|X|
+| Edit webform source code | | | |X|X|
+| View any webform submission | | | |X|X|
+| View own webform submission | | | |X|X|
+| Webform Node | | | | | |
+| Delete webform submissions for any node | | | |X|X|
+| Delete webform submissions for own node | | | |X|X|
+| Edit webform submissions for any node | | | |X|X|
+| Edit webform submissions for own node | | | |X|X|
+| View webform submissions for any node | | | |X|X|
+| View webform submissions for own node | | | |X|X|
+| Webform Submission Log | | | | | |
 | Access the webform submission log | | | | |X|
 | Webform Templates | | | | |X|
 | Administer webform templates | | | | |X|
