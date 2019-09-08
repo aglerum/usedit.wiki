@@ -2,8 +2,6 @@
 
 _Only the selected permissions are listed._
 
-WORK IN PROGRESS
-
 ## Anonymous user
 
 ### Comment
@@ -52,26 +50,26 @@ All permissions selected.
 
 | PERMISSION | Anonymous user | Authenticated user | Custodian | Moderator | Administrator
 | ----- | ----- | ----- | ----- | ----- | ----- |
-| Actions | | | | |X|
+| Actions | | | | | |
 | Administer actions | | | | |X|
-| Backup and Migrate | | | | |X|
+| Backup and Migrate | | | | | |
 | Access backup files | | | | |X|
 | Administer Backup and Migrate | | | | |X|
 | Perform a backup | | | | |X|
 | Restore the site | | | | |X|
-| Block | | | | |X|
+| Block | | | | | |
 | Administer blocks | | | | |X|
-| CAPTCHA | | | | |X|
+| CAPTCHA | | | | | |
 | Administer CAPTCHA settings | | | | |X|
-| Skip CAPTCHA | | | | |X|
-| Comment | | | | |X|
+| Skip CAPTCHA | | | |X|X|
+| Comment | | | | | |
 | Administer comment types and settings | | | | |X|
-| Administer comments and comment settings | | | | |X|
-| Edit own comments | | | | |X|
-| Post comments | | | | |X|
-| Skip comment approval | | | | |X|
-| View comments | | | | |X|
-| Configuration Manager | | | | |X|
+| Administer comments and comment settings | | | |X|X|
+| Edit own comments | |X|X|X|X|
+| Post comments | |X|X|X|X|
+| Skip comment approval | |X|X|X|X|
+| View comments |X|X|X|X|X|
+| Configuration Manager | | | | | |
 | Export configuration | | | | |X|
 | Import configuration | | | | |X|
 | Synchronize configuration | | | | |X|
@@ -79,33 +77,33 @@ All permissions selected.
 | Delete any configuration | | | | |X|
 | Revert any configuration | | | | |X|
 | View configuration updates report | | | | |X|
-| Contact | | | | |X|
+| Contact | | | | | |
 | Administer contact forms and contact form settings | | | | |X|
-| Use the site-wide contact form | | | | |X|
-| Use users' personal contact forms | | | | |X|
-| Content Moderation | | | | |X|
-| Editorial workflow: Use Approved to Publish transition. | | | | |X|
-| Editorial workflow: Use Archive transition. | | | | |X|
-| Editorial workflow: Use Create New Draft transition. | | | | |X|
-| Editorial workflow: Use Publish transition. | | | | |X|
-| Editorial workflow: Use Review for Publication transition. | | | | |X|
-| Editorial workflow: Use Revise and Resubmit transition. | | | | |X|
-| Equipment Registration workflow: Use Create New Draft transition. | | | | |X|
-| Equipment Registration workflow: Use Publish transition. | | | | |X|
-| View any unpublished content | | | | |X|
-| View the latest version | | | | |X|
-| Contextual Links | | | | |X|
+| Use the site-wide contact form |X|X|X|X|X|
+| Use users' personal contact forms | |X|X|X|X|
+| Content Moderation | | | | | |
+| Editorial workflow: Use Approved to Publish transition. | | | |X|X|
+| Editorial workflow: Use Archive transition. | | | |X|X|
+| Editorial workflow: Use Create New Draft transition. | | |X|X|X|
+| Editorial workflow: Use Publish transition. | | | |X|X|
+| Editorial workflow: Use Review for Publication transition. | | |X|X|X|
+| Editorial workflow: Use Revise and Resubmit transition. | | | |X|X|
+| Equipment Registration workflow: Use Create New Draft transition. | | |X|X|X|
+| Equipment Registration workflow: Use Publish transition. | | | |X|X|
+| View any unpublished content | | | |X|X|
+| View the latest version | | |X|X|X|
+| Contextual Links | | | | | |
 | Use contextual links | | | | |X|
-| Entity Browser | | | | |X|
+| Entity Browser | | | | | |
 | Access Paragraphs library items pages | | | | |X|
 | Administer entity browsers | | | | |X|
-| Entity Usage | | | | |X|
+| Entity Usage | | | | | |
 | Access entity usage statistics | | | | |X|
 | Access the form to launch batch updates on existing entities | | | | |X|
 | Administer Entity Usage | | | | |X|
-| Facets | | | | |X|
+| Facets | | | | | |
 | Administer Facets | | | | |X|
-| Field UI | | | | |X|
+| Field UI | | | | | |
 | Comment: Administer display | | | | |X|
 | Contact message: Administer display | | | | |X|
 | Content: Administer display | | | | |X|
@@ -137,64 +135,67 @@ All permissions selected.
 | User: Administer form display | | | | |X|
 | Profile: Administer form display | | | | |X|
 | Add, edit, and delete custom display modes. | | | | |X|
-| File | | | | |X|
-| Access the Files overview page | | | | |X|
-| Filter | | | | |X|
+| File | | | | | |
+| Access the Files overview page | | | |X|X|
+| Filter | | | | | |
 | Administer text formats and filters | | | | |X|
-| Use the Basic HTML text format | | | | |X|
+| Use the Basic HTML text format | |X|X|X|X|
 | Use the Full HTML text format | | | | |X|
-| Use the Restricted HTML text format | | | | |X|
-| Geolocation | | | | |X|
+| Use the Restricted HTML text format |X| | | |X|
+| Geolocation | | | | | |
 | Configure Geolocation | | | | |X|
 | Google Analytics | | | | |X|
 | Add JavaScript snippets | | | | |X|
 | Administer Google Analytics | | | | |X|
-| Opt-in or out of tracking | | | | |X|
+| Opt-in or out of tracking | |X|X|X|X|
 | Use PHP for tracking visibility | | | | |X|
-| Image | | | | |X|
+| Image | | | | | |
 | Administer image styles | | | | |X|
-| Masquerade | | | | |X|
-| Masquerade as Administrator | | | | |X|
-| Masquerade as Authenticated user | | | | |X|
-| Masquerade as Custodian | | | | |X|
-| Masquerade as Moderator | | | | |X|
-| Masquerade as any user except super user | | | | |X|
-| Media | | | | |X|
-| File: Create new media | | | | |X|
-| Image: Create new media | | | | |X|
-| Remote video: Create new media | | | | |X|
-| Video: Create new media | | | | |X|
-| Audio: Delete any media | | | | |X|
-| File: Delete any media | | | | |X|
-| Image: Delete any media | | | | |X|
-| Remote video: Delete any media | | | | |X|
-| Video: Delete any media | | | | |X|
-| Audio: Delete own media | | | | |X|
-| File: Delete own media | | | | |X|
-| Image: Delete own media | | | | |X|
-| Remote video: Delete own media | | | | |X|
-| Video: Delete own media | | | | |X|
-| Audio: Edit any media | | | | |X|
-| File: Edit any media | | | | |X|
-| Image: Edit any media | | | | |X|
-| Remote video: Edit any media | | | | |X|
-| Video: Edit any media | | | | |X|
-| Audio: Edit own media | | | | |X|
-| File: Edit own media | | | | |X|
-| Image: Edit own media | | | | |X|
-| Remote video: Edit own media | | | | |X|
-| Video: Edit own media | | | | |X|
-| Access media overview | | | | |X|
+| Masquerade | | | | | |
+| Masquerade as Administrator | | | |X|X|
+| Masquerade as Authenticated user | | |X|X|X|
+| Masquerade as Custodian | | | |X|X|
+| Masquerade as Moderator | | | |X|X|
+| Masquerade as any user except super user | | | |X|X|
+| Media | | | | | |
+| File: Create new media | |X|X|X|X|
+| Image: Create new media | |X|X|X|X|
+| Remote video: Create new media | |X|X|X|X|
+| Video: Create new media | |X|X|X|X|
+| Audio: Delete any media | | | |X|X|
+| File: Delete any media | | | |X|X|
+| Image: Delete any media | | | |X|X|
+| Remote video: Delete any media | | | |X|X|
+| Video: Delete any media | |X|X|X|X|
+| Audio: Delete own media | |X|X|X|X|
+| File: Delete own media | |X|X|X|X|
+| Image: Delete own media | |X|X|X|X|
+| Remote video: Delete own media | |X|X|X|X|
+| Video: Delete own media | |X|X|X|X|
+| Audio: Edit any media | | | |X|X|
+| File: Edit any media | | | |X|X|
+| Image: Edit any media | | | |X|X|
+| Remote video: Edit any media | | | |X|X|
+| Video: Edit any media | | | |X|X|
+| Audio: Edit own media | |X|X|X|X|
+| File: Edit own media | |X|X|X|X|
+| Image: Edit own media | |X|X|X|X|
+| Remote video: Edit own media | |X|X|X|X|
+| Video: Edit own media | |X|X|X|X|
+| Access media overview | | | |X|X|
 | Administer media | | | | |X|
 | Administer media types | | | | |X|
-| Create media | | | | |X|
-| Delete own media | | | | |X|
-| Update any media | | | | |X|
-| Update own media | | | | |X|
-| View all media revisions | | | | |X|
-| View media | | | | |X|
-| View own unpublished media  | | | | |X|
-| Migrate Tools | | | | |X|
+| Create media | |X|X|X|X|
+| Delete any media | | | |X|X|
+| Delete own media | |X|X|X|X|
+| Update any media | | | |X|X|
+| Update own media | |X|X|X|X|
+| View all media revisions | | | |X|X|
+| View media |X|X|X|X|X|
+| View own unpublished media  | |X|X|X|X|
+| Migrate Tools | | | | | |
+
+STOPPED HERE
 | Administer migrations | | | | |X|
 | Node | | | | |X|
 | Article: Create new content | | | | |X|
