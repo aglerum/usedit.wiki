@@ -1,75 +1,29 @@
 # Drupal User Permissions
 
-_Only the selected permissions are listed._
-
-## Anonymous user
-
-### Comment
-
-* View comments
-
-### Contact
-
-* Use the site-wide contact form
-
-### Filter
-
-* Use the Restricted HTML text format	
-
-### Media
-
-* View media
-
-### Node
-
-* View published content
-
-### Search
-
-* Use search
-
----
- 
-## Authenticated user	
-
----
- 
-## Custodian	
-
----
- 
-## Moderator	
-
----
- 
-## Administrator
-
-All permissions selected.
-
 ## MATRIX
 
 | PERMISSION | Anonymous user | Authenticated user | Custodian | Moderator | Administrator
 | ----- | ----- | ----- | ----- | ----- | ----- |
-| Actions | | | | | |
+| **Actions** | | | | | |
 | Administer actions | | | | |X|
 | Backup and Migrate | | | | | |
 | Access backup files | | | | |X|
 | Administer Backup and Migrate | | | | |X|
 | Perform a backup | | | | |X|
 | Restore the site | | | | |X|
-| Block | | | | | |
+| **Block** | | | | | |
 | Administer blocks | | | | |X|
-| CAPTCHA | | | | | |
+| **CAPTCHA** | | | | | |
 | Administer CAPTCHA settings | | | | |X|
 | Skip CAPTCHA | | | |X|X|
-| Comment | | | | | |
+| **Comment** | | | | | |
 | Administer comment types and settings | | | | |X|
 | Administer comments and comment settings | | | |X|X|
 | Edit own comments | |X|X|X|X|
 | Post comments | |X|X|X|X|
 | Skip comment approval | |X|X|X|X|
 | View comments |X|X|X|X|X|
-| Configuration Manager | | | | | |
+| **Configuration Manager** | | | | | |
 | Export configuration | | | | |X|
 | Import configuration | | | | |X|
 | Synchronize configuration | | | | |X|
@@ -77,11 +31,11 @@ All permissions selected.
 | Delete any configuration | | | | |X|
 | Revert any configuration | | | | |X|
 | View configuration updates report | | | | |X|
-| Contact | | | | | |
+| **Contact** | | | | | |
 | Administer contact forms and contact form settings | | | | |X|
 | Use the site-wide contact form |X|X|X|X|X|
 | Use users' personal contact forms | |X|X|X|X|
-| Content Moderation | | | | | |
+| **Content Moderation** | | | | | |
 | Editorial workflow: Use Approved to Publish transition. | | | |X|X|
 | Editorial workflow: Use Archive transition. | | | |X|X|
 | Editorial workflow: Use Create New Draft transition. | | |X|X|X|
@@ -92,18 +46,18 @@ All permissions selected.
 | Equipment Registration workflow: Use Publish transition. | | | |X|X|
 | View any unpublished content | | | |X|X|
 | View the latest version | | |X|X|X|
-| Contextual Links | | | | | |
+| **Contextual Links** | | | | | |
 | Use contextual links | | | | |X|
-| Entity Browser | | | | | |
+| **Entity Browser** | | | | | |
 | Access Paragraphs library items pages | | | | |X|
 | Administer entity browsers | | | | |X|
-| Entity Usage | | | | | |
+| **Entity Usage** | | | | | |
 | Access entity usage statistics | | | | |X|
 | Access the form to launch batch updates on existing entities | | | | |X|
 | Administer Entity Usage | | | | |X|
-| Facets | | | | | |
+| **Facets** | | | | | |
 | Administer Facets | | | | |X|
-| Field UI | | | | | |
+| **Field UI** | | | | | |
 | Comment: Administer display | | | | |X|
 | Contact message: Administer display | | | | |X|
 | Content: Administer display | | | | |X|
@@ -135,29 +89,29 @@ All permissions selected.
 | User: Administer form display | | | | |X|
 | Profile: Administer form display | | | | |X|
 | Add, edit, and delete custom display modes. | | | | |X|
-| File | | | | | |
+| **File** | | | | | |
 | Access the Files overview page | | | |X|X|
-| Filter | | | | | |
+| **Filter** | | | | | |
 | Administer text formats and filters | | | | |X|
 | Use the Basic HTML text format | |X|X|X|X|
 | Use the Full HTML text format | | | | |X|
 | Use the Restricted HTML text format |X| | | |X|
-| Geolocation | | | | | |
+| **Geolocation** | | | | | |
 | Configure Geolocation | | | | |X|
 | Google Analytics | | | | |X|
 | Add JavaScript snippets | | | | |X|
 | Administer Google Analytics | | | | |X|
 | Opt-in or out of tracking | |X|X|X|X|
 | Use PHP for tracking visibility | | | | |X|
-| Image | | | | | |
+| **Image** | | | | | |
 | Administer image styles | | | | |X|
-| Masquerade | | | | | |
+| **Masquerade** | | | | | |
 | Masquerade as Administrator | | | |X|X|
 | Masquerade as Authenticated user | | |X|X|X|
 | Masquerade as Custodian | | | |X|X|
 | Masquerade as Moderator | | | |X|X|
 | Masquerade as any user except super user | | | |X|X|
-| Media | | | | | |
+| **Media** | | | | | |
 | File: Create new media | |X|X|X|X|
 | Image: Create new media | |X|X|X|X|
 | Remote video: Create new media | |X|X|X|X|
@@ -195,7 +149,7 @@ All permissions selected.
 | View own unpublished media  | |X|X|X|X|
 | Migrate Tools | | | | | |
 | Administer migrations | | | | |X|
-| Node | | | | | |
+| **Node** | | | | | |
 | Article: Create new content | | | |X|X|
 | Basic page: Create new content | | | |X|X|
 | Equipment Profile: Create new content | | |X|X|X|
@@ -261,7 +215,7 @@ All permissions selected.
 | View all revisions | | | |X|X|
 | View published content |X|X|X|X|X|
 | View own unpublished content | | |X|X|X|
-| Paragraphs | | | | | |
+| **Paragraphs** | | | | | |
 | Administer Paragraphs settings | | | | |X|
 | Administer Paragraphs types | | | | |X|
 | Edit behavior plugin settings | | | | |X|
@@ -276,15 +230,15 @@ All permissions selected.
 | From library: Edit content | | | | |X|
 | From library: View content | | | | |X|
 | Bypass Paragraphs type content access control | | | | |X|
-| Path | | | | | |
+| **Path** | | | | | |
 | Administer URL aliases | | | | |X|
 | Create and edit URL aliases | | | | |X|
-| Pathauto | | | | | |
+| **Pathauto** | | | | | |
 | Administer pathauto | | | | |X|
 | Notify of Path Changes | | | | |X|
 | PoolParty Semantic Connector | | | | |X|
 | Administer the PoolParty Semantic Connector | | | | |X|
-| Profile | | | | | |
+| **Profile** | | | | | |
 | Access the profile entities overview page | | | | |X|
 | Administer profile entities | | | | |X|
 | Administer profile types | | | | |X|
@@ -298,44 +252,44 @@ All permissions selected.
 | View any profile entities | | | |X|X|
 | View own profile entities | |X|X|X|X|
 | View own unpublished profile entities | | |X|X|X|
-| Quick Edit | | | | | |
+| **Quick Edit** | | | | | |
 | Access in-place editing | | | | |X|
-| RESTful Web Services | | | | | |
+| **RESTful Web Services** | | | | | |
 | Administer REST resource configuration | | | | |X|
-| Real name | | | | | |
+| **Real name** | | | | | |
 | Administer Real Name | | | | |X|
-| Responsive Image | | | | | |
+| **Responsive Image** | | | | | |
 | Administer responsive images | | | | |X|
-| Rules | | | | | |
+| **Rules** | | | | | |
 | Administer Rules | | | | |X|
 | Administer Rules components | | | | |X|
 | Administer Rules reactions | | | | |X|
 | Bypass Rules access control | | | | |X|
 | View Rules debug log | | | | |X|
-| Scheduler | | | | | |
+| **Scheduler** | | | | | |
 | Administer scheduler | | | |X|X|
 | Schedule content publication | | |X|X|X|
 | View scheduled content list | | |X|X|X|
-| Search | | | | | |
+| **Search** | | | | | |
 | Administer search | | | | |X|
 | Use advanced search |X|X|X|X|X|
 | Use search |X|X|X|X|X|
-| Search API | | | | | |
+| **Search API** | | | | | |
 | Administer Search API | | | | |X|
-| Shortcut | | | | | |
+| **Shortcut** | | | | | |
 | Administer shortcuts | | | | |X|
 | Edit current shortcut set | | | | |X|
 | Select any shortcut set | | | | |X|
 | Use shortcuts | |X|X|X|X|
-| Statistics | | | | | |
+| **Statistics** | | | | | |
 | Administer statistics | | | | |X|
 | View content hits | | | | |X|
-| Structured data JSON-LD | | | | | |
+| **Structured data JSON-LD** | | | | | |
 | Manage structured data json | | | | |X|
-| Synonyms | | | | | |
+| **Synonyms** | | | | | |
 | Access synonyms entity autocomplete | | |X|X|X|
 | Administer synonyms | | | | |X|
-| System | | | | | |
+| **System** | | | | | |
 | Administer menus and menu items | | | | |X|
 | Administer modules | | | | |X|
 | Administer site configuration | | | | |X|
@@ -346,7 +300,7 @@ All permissions selected.
 | Use the site in maintenance mode | | | |X|X|
 | View site reports | | | |X|X|
 | View the administration theme | | | | |X|
-| Taxonomy | | | | | |
+| **Taxonomy** | | | | | |
 | Entity: Create terms | | |X|X|X|
 | Equipment Class: Create terms | | |X|X|X|
 | Equipment Manufacturers: Create terms | | |X|X|X|
@@ -370,11 +324,11 @@ All permissions selected.
 | Tags: Edit terms | | |X|X|X|
 | Access the taxonomy vocabulary overview page | | |X|X|X|
 | Administer vocabularies and terms | | | |X|X|
-| Toolbar | | | | | |
+| **Toolbar** | | | | | |
 | Use the toolbar | | |X|X|X|
-| Tour | | | | | |
+| **Tour** | | | | | |
 | Access tours | | | | |X|
-| User | | | | | |
+| **User** | | | | | |
 | Administer account settings | | | | |X|
 | Administer permissions | | | | |X|
 | Administer users | | | | |X|
@@ -382,9 +336,9 @@ All permissions selected.
 | Change own username | | | | |X|
 | Select method for cancelling account | | | | |X|
 | View user information | |X|X|X|X|
-| Views UI | | | | | |
+| **Views UI** | | | | | |
 | Administer views | | | | |X|
-| Webform | | | | | |
+| **Webform** | | | | | |
 | Access any webform configuration | | | |X|X|
 | Access own webform configuration | | | |X|X|
 | Access the webform overview page | | | |X|X|
@@ -413,11 +367,11 @@ All permissions selected.
 | Edit webform submissions for own node | | | |X|X|
 | View webform submissions for any node | | | |X|X|
 | View webform submissions for own node | | | |X|X|
-| Webform Submission Log | | | | | |
+| **Webform Submission Log** | | | | | |
 | Access the webform submission log | | | | |X|
-| Webform Templates | | | | |X|
+| **Webform Templates** | | | | | |
 | Administer webform templates | | | | |X|
-| Workflows | | | | |X|
+| **Workflows** | | | | | |
 | Administer workflows | | | | |X|
-| reCAPTCHA | | | | |X|
+| **reCAPTCHA** | | | | |X|
 | Administer reCAPTCHA | | | | |X|
